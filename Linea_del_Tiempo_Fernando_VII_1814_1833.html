@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Historia de España — Fernando VII (1814-1833)</title>
+<style>
+:root{
+  --bg:#f7f4ef; --card:#fff; --ink:#253238; --muted:#66757d;
+  --accent:#2f7d73; --accent2:#d88b5a; --line:#d8e1de;
+  --soft:#eaf3f0; --soft2:#fff0e6; --shadow:0 10px 28px rgba(35,55,60,.10);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:linear-gradient(135deg,#214f4a,#3f8178);color:white;padding:48px 20px 42px;text-align:center}
+header .tag{display:inline-block;background:rgba(255,255,255,.16);padding:7px 13px;border-radius:999px;font-size:.86rem;margin-bottom:12px}
+h1{font-size:clamp(1.8rem,4vw,3rem);margin:0 auto 10px;max-width:950px}
+.subtitle{max-width:820px;margin:auto;opacity:.92}
+nav{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:8px;padding:10px;flex-wrap:wrap}
+nav button,.filter button{border:0;background:#edf2f0;color:#31504d;padding:10px 15px;border-radius:999px;cursor:pointer;font-weight:700}
+nav button.active,.filter button.active{background:var(--accent);color:white}
+main{max-width:1100px;margin:0 auto;padding:30px 18px 60px}
+.section{display:none}.section.active{display:block}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.card h3{margin-top:0;color:var(--accent)}
+.date{font-weight:800;color:var(--accent2);font-size:.92rem}
+.timeline{position:relative;margin:25px 0}
+.timeline:before{content:"";position:absolute;left:18px;top:0;bottom:0;width:3px;background:#c9d9d5}
+.event{position:relative;margin:0 0 18px 0;padding-left:52px}
+.dot{position:absolute;left:8px;top:18px;width:23px;height:23px;border-radius:50%;background:var(--accent);border:5px solid var(--bg)}
+.eventbox{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:0 7px 18px rgba(35,55,60,.07)}
+.eventbox h3{margin:4px 0 8px}
+.eventbox p{margin:6px 0}
+.badge{display:inline-block;padding:4px 9px;border-radius:999px;background:var(--soft);font-size:.78rem;font-weight:800;color:#2c635c}
+.badge.orange{background:var(--soft2);color:#9a5a32}
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0 22px}
+.fact{border-left:5px solid var(--accent2);background:var(--soft2);padding:14px 16px;border-radius:10px;margin:15px 0}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.compare{grid-template-columns:1fr}}
+.quiz-question{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px;margin:14px 0}
+.option{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border:1px solid #ccd7d4;background:white;border-radius:11px;cursor:pointer}
+.option:hover{background:#f1f7f5}
+.option.correct{border-color:#5b9a75;background:#e8f5ed}
+.option.wrong{border-color:#c66;background:#fff0f0}
+.result{font-weight:800;margin-top:12px}
+.progress{height:10px;background:#dfe8e5;border-radius:20px;overflow:hidden}
+.progress span{display:block;height:100%;background:var(--accent);width:0}
+footer{text-align:center;color:var(--muted);padding:30px}
+.small{font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="tag">HISTORIA DE ESPAÑA · TEMA 3</div>
+  <h1>Restauración del absolutismo e intentos liberales durante el reinado de Fernando VII</h1>
+  <p class="subtitle">1814–1833 · Línea del tiempo interactiva basada en los apuntes proporcionados</p>
+</header>
+
+<nav>
+  <button class="active" data-section="timeline">📜 Línea del tiempo</button>
+  <button data-section="stages">🔎 Etapas</button>
+  <button data-section="america">🌎 América</button>
+  <button data-section="succession">👑 Sucesión y carlismo</button>
+  <button data-section="quiz">🧠 Quiz</button>
+</nav>
+
+<main>
+<section id="timeline" class="section active">
+  <div class="intro">
+    <h2>De 1814 a 1833</h2>
+    <p>El reinado de Fernando VII se divide en tres etapas: <strong>Sexenio Absolutista (1814–1820)</strong>, <strong>Trienio Liberal (1820–1823)</strong> y <strong>Década Ominosa (1823–1833)</strong>.</p>
+    <div class="fact"><strong>Idea clave:</strong> el periodo estuvo marcado por la alternancia entre absolutismo y liberalismo, la represión de los liberales y el proceso de emancipación de la América española.</div>
+  </div>
+
+  <div class="filter">
+    <button class="active" data-filter="all">Todos</button>
+    <button data-filter="abs">Absolutismo</button>
+    <button data-filter="lib">Liberalismo</button>
+    <button data-filter="america">América</button>
+    <button data-filter="succ">Sucesión</button>
+  </div>
+
+  <div class="timeline">
+    <article class="event" data-type="abs"><div class="dot"></div><div class="eventbox">
+      <span class="date">1814</span><span class="badge orange">Absolutismo</span>
+      <h3>Regreso de Fernando VII</h3>
+      <p>Tras el Tratado de Valençay (11 de diciembre de 1813), Napoleón reconoció a Fernando VII como rey. Regresó a la península en marzo de 1814.</p>
+      <p>Las Cortes esperaban que jurase la Constitución, pero no lo hizo. Abolió la Constitución de 1812 y restauró el Antiguo Régimen.</p>
+    </div></article>
+
+    <article class="event" data-type="abs"><div class="dot"></div><div class="eventbox">
+      <span class="date">1814–1820</span><span class="badge orange">Sexenio Absolutista</span>
+      <h3>Represión y pronunciamientos</h3>
+      <p>Se produjo un periodo de inmovilismo político, crisis económicas y hacendísticas y represión de los liberales.</p>
+      <p>Los liberales recurrieron a la clandestinidad, las sociedades secretas y los pronunciamientos.</p>
+    </div></article>
+
+    <article class="event" data-type="abs"><div class="dot"></div><div class="eventbox">
+      <span class="date">1815</span>
+      <h3>Pronunciamiento de Porlier</h3>
+      <p>El pronunciamiento de Porlier en Galicia terminó con el fusilamiento de su promotor.</p>
+    </div></article>
+
+    <article class="event" data-type="abs"><div class="dot"></div><div class="eventbox">
+      <span class="date">1817</span>
+      <h3>Pronunciamiento de Lacy</h3>
+      <p>El pronunciamiento de Lacy en Cataluña también fracasó y su promotor fue fusilado.</p>
+    </div></article>
+
+    <article class="event" data-type="lib"><div class="dot"></div><div class="eventbox">
+      <span class="date">1 de enero de 1820</span><span class="badge">Liberalismo</span>
+      <h3>Pronunciamiento de Riego</h3>
+      <p>Rafael del Riego se pronunció en Cabezas de San Juan (Sevilla) al frente de tropas acantonadas para ser trasladadas a América.</p>
+      <p>El levantamiento se extendió y el gobierno no pudo controlarlo. Comenzó así el Trienio Liberal.</p>
+    </div></article>
+
+    <article class="event" data-type="lib"><div class="dot"></div><div class="eventbox">
+      <span class="date">1820–1823</span><span class="badge">Trienio Liberal</span>
+      <h3>La Constitución de 1812 vuelve al poder</h3>
+      <p>Se recuperó la Constitución de 1812 y se desarrolló una cultura política basada en las libertades de expresión, prensa y reunión.</p>
+      <p>Destacaron las sociedades patrióticas. Dentro del liberalismo se distinguieron <strong>moderados</strong> y <strong>exaltados</strong>.</p>
+    </div></article>
+
+    <article class="event" data-type="lib"><div class="dot"></div><div class="eventbox">
+      <span class="date">1822</span><span class="badge">Contrarrevolución</span>
+      <h3>Insurrecciones realistas</h3>
+      <p>Los partidarios del Antiguo Régimen intentaron recuperar el poder mediante insurrecciones, como la de la Guardia Real en 1822.</p>
+      <p>En el campo, los realistas se extendieron especialmente por Cataluña, el País Vasco y el norte de Castilla. La insurrección tomó cuerpo en la Regencia de Urgel.</p>
+    </div></article>
+
+    <article class="event" data-type="lib"><div class="dot"></div><div class="eventbox">
+      <span class="date">1822–1823</span><span class="badge">Intervención extranjera</span>
+      <h3>Los Cien Mil Hijos de San Luis</h3>
+      <p>El Congreso de Verona de 1822 decidió intervenir en España. La operación fue dirigida por el Duque de Angulema.</p>
+      <p>Los Cien Mil Hijos de San Luis, junto con voluntarios realistas españoles del llamado Ejército de la Fe, permitieron restaurar el poder absoluto del rey.</p>
+    </div></article>
+
+    <article class="event" data-type="abs"><div class="dot"></div><div class="eventbox">
+      <span class="date">1823–1833</span><span class="badge orange">Década Ominosa</span>
+      <h3>Restauración del absolutismo</h3>
+      <p>También conocida como Década Negra. Se derogó de nuevo la Constitución de 1812 y se implantaron otra vez las instituciones del Antiguo Régimen.</p>
+      <p>Los liberales volvieron a ser perseguidos. A partir de 1826 también surgieron movimientos realistas armados que criticaban la política del gobierno.</p>
+    </div></article>
+
+    <article class="event" data-type="abs"><div class="dot"></div><div class="eventbox">
+      <span class="date">11 de marzo de 1827</span><span class="badge orange">Realismo</span>
+      <h3>Revuelta de los Agraviados</h3>
+      <p>También llamada Guerra dels Malcontents. Comenzó en Tortosa y se extendió por Cataluña.</p>
+      <p>Fue una sublevación de campesinos y artesanos rurales que afirmaban actuar contra los “traidores del gobierno”, no contra el monarca. Fernando VII viajó allí y la insurrección fue extinguida.</p>
+    </div></article>
+
+    <article class="event" data-type="succ"><div class="dot"></div><div class="eventbox">
+      <span class="date">1830</span><span class="badge">Sucesión</span>
+      <h3>Pragmática Sanción y nacimiento de Isabel</h3>
+      <p>Fernando VII no tenía descendencia. La Pragmática Sanción derogó la Ley Sálica, que impedía reinar a las mujeres.</p>
+      <p>Nació su hija Isabel, que pasó a ser heredera. Carlos María Isidro, hermano del rey, rechazó la medida y defendió su derecho al trono.</p>
+    </div></article>
+
+    <article class="event" data-type="america"><div class="dot"></div><div class="eventbox">
+      <span class="date">1810–1824</span><span class="badge">América</span>
+      <h3>Emancipación de la América española</h3>
+      <p>Los criollos reclamaban reformas y una mayor participación en el gobierno. La crisis económica de España y la coyuntura internacional favorecieron el proceso independentista.</p>
+      <p>Gran Bretaña y Estados Unidos apoyaron las independencias con armas y capitales. La derrota definitiva española se produjo en la <strong>Batalla de Ayacucho (1824)</strong>.</p>
+    </div></article>
+
+    <article class="event" data-type="succ"><div class="dot"></div><div class="eventbox">
+      <span class="date">1833</span><span class="badge">Sucesión y carlismo</span>
+      <h3>Muerte de Fernando VII</h3>
+      <p>Tras su muerte se abrió el problema sucesorio. Isabel heredó el trono con el apoyo de los liberales, mientras los partidarios de Carlos María Isidro defendieron su candidatura.</p>
+      <p>Se inicia así el conflicto que dará lugar al carlismo y a las guerras carlistas del siglo XIX.</p>
+    </div></article>
+  </div>
+</section>
+
+<section id="stages" class="section">
+  <div class="intro"><h2>Las tres etapas del reinado</h2><p>Haz clic en cada bloque para repasar las características principales.</p></div>
+  <div class="grid">
+    <div class="card"><div class="date">1814–1820</div><h3>Sexenio Absolutista</h3><p>Fernando VII restaura el absolutismo y abole la Constitución de 1812. Se intensifica la represión contra los liberales.</p><div class="fact"><strong>Palabras clave:</strong> absolutismo · represión · clandestinidad · pronunciamientos</div></div>
+    <div class="card"><div class="date">1820–1823</div><h3>Trienio Liberal</h3><p>El pronunciamiento de Riego permite recuperar la Constitución de 1812. Se desarrolla una cultura política liberal y aparecen diferencias entre moderados y exaltados.</p><div class="fact"><strong>Palabras clave:</strong> Constitución · libertades · sociedades patrióticas · moderados · exaltados</div></div>
+    <div class="card"><div class="date">1823–1833</div><h3>Década Ominosa</h3><p>La intervención de los Cien Mil Hijos de San Luis restaura el absolutismo. Se vuelve a derogar la Constitución y continúa la represión.</p><div class="fact"><strong>Palabras clave:</strong> absolutismo · Década Negra · Agraviados · problema sucesorio</div></div>
+  </div>
+  <h2 style="margin-top:32px">Moderados y exaltados</h2>
+  <div class="compare">
+    <div class="card"><h3>Moderados</h3><p>Gobernaron hasta 1822 y eran partidarios de un entendimiento con las élites del Antiguo Régimen.</p></div>
+    <div class="card"><h3>Exaltados</h3><p>Gobernaron desde mediados de 1822 hasta el final del Trienio y buscaban un liberalismo más extremo, apoyado en la Constitución, las sociedades patrióticas y la milicia.</p></div>
+  </div>
+</section>
+
+<section id="america" class="section">
+  <div class="intro"><h2>🌎 La emancipación de la América española (1810–1824)</h2><p>El proceso independentista fue favorecido por las demandas de los criollos, la debilidad económica de España y la coyuntura internacional.</p></div>
+  <div class="grid">
+    <div class="card"><div class="date">1 · 1808–1814</div><h3>Inicio del proceso</h3><p>En América se formaron Juntas. Algunas defendían al rey de España y otras buscaban la independencia. Se produjeron reformas agrarias y abolición de la esclavitud en algunos territorios.</p></div>
+    <div class="card"><div class="date">2 · 1814–1820</div><h3>Restauración fernandina</h3><p>La restauración del absolutismo español y la actuación militar dificultaron el proceso, aunque continuaron las tensiones independentistas.</p></div>
+    <div class="card"><div class="date">3 · 1820–1824</div><h3>Consolidación</h3><p>Se consolidaron las independencias. La derrota definitiva se produjo en Ayacucho (Perú) en 1824. El imperio español quedó reducido a Cuba, Puerto Rico y Filipinas.</p></div>
+  </div>
+  <div class="fact"><strong>Consecuencia económica:</strong> España perdió mercados y materias primas americanos y tuvo que adaptarse a una nueva situación económica, mientras otros países europeos avanzaban en la industrialización.</div>
+  <div class="card"><h3>Influencias y apoyos</h3><p>Ideológicamente, los movimientos estaban influenciados por la independencia de Estados Unidos (1776), la de Haití (1804) y la Revolución Francesa (1789). Gran Bretaña y Estados Unidos ayudaron con armas y capitales.</p></div>
+</section>
+
+<section id="succession" class="section">
+  <div class="intro"><h2>👑 Problema sucesorio y origen del carlismo</h2><p>La sucesión de Fernando VII provocó un conflicto entre los partidarios de Isabel y los de Carlos María Isidro.</p></div>
+  <div class="timeline">
+    <article class="event" data-type="succ"><div class="dot"></div><div class="eventbox"><span class="date">Antes de 1830</span><h3>Carlos María Isidro</h3><p>El hermano de Fernando VII había sido reconocido como heredero antes del nacimiento de Isabel y defendía su derecho al trono.</p></div></article>
+    <article class="event" data-type="succ"><div class="dot"></div><div class="eventbox"><span class="date">1830</span><h3>Pragmática Sanción</h3><p>Fernando VII derogó la Ley Sálica, permitiendo que una mujer pudiera reinar. Nació Isabel, que pasó a ser heredera.</p></div></article>
+    <article class="event" data-type="succ"><div class="dot"></div><div class="eventbox"><span class="date">1833</span><h3>Comienza el conflicto</h3><p>Tras la muerte de Fernando VII, Isabel accedió al trono con el apoyo de los liberales. Los carlistas defendieron los derechos de Carlos María Isidro.</p></div></article>
+  </div>
+  <div class="compare">
+    <div class="card"><h3>Isabel</h3><p><strong>Apoyos:</strong> liberales.</p></div>
+    <div class="card"><h3>Carlos María Isidro</h3><p><strong>Apoyos:</strong> absolutistas y futuros carlistas.</p></div>
+  </div>
+</section>
+
+<section id="quiz" class="section">
+  <div class="intro"><h2>🧠 Comprueba lo que sabes</h2><p>Responde y comprueba al instante. <strong>10 preguntas</strong>.</p><div class="progress"><span id="bar"></span></div></div>
+  <div id="quizBox"></div>
+  <div id="score" class="result"></div>
+</section>
+</main>
+
+<footer>Historia de España · Tema 3 · Recurso interactivo creado a partir de los apuntes proporcionados.</footer>
+
+<script>
+const navButtons=document.querySelectorAll('nav button');
+const sections=document.querySelectorAll('.section');
+navButtons.forEach(b=>b.addEventListener('click',()=>{
+  navButtons.forEach(x=>x.classList.remove('active')); b.classList.add('active');
+  sections.forEach(s=>s.classList.toggle('active',s.id===b.dataset.section));
+  window.scrollTo({top:0,behavior:'smooth'});
+}));
+
+document.querySelectorAll('.filter button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter button').forEach(x=>x.classList.remove('active'));
+    btn.classList.add('active');
+    const f=btn.dataset.filter;
+    document.querySelectorAll('.event').forEach(e=>{
+      e.style.display=(f==='all'||e.dataset.type===f)?'block':'none';
+    });
+  });
+});
+
+const questions=[
+  ["¿Qué Constitución fue abolida por Fernando VII al regresar en 1814?",["La Constitución de 1812","La Constitución de 1837","La Constitución de 1845"],0],
+  ["¿Qué pronunciamiento inició el Trienio Liberal?",["Porlier","Riego","Lacy"],1],
+  ["¿Entre qué años se desarrolló el Trienio Liberal?",["1814–1820","1820–1823","1823–1833"],1],
+  ["¿Quién dirigió la intervención de los Cien Mil Hijos de San Luis?",["Duque de Angulema","Rafael del Riego","Carlos María Isidro"],0],
+  ["¿Cómo se conoce también la Década Ominosa?",["Década Patriótica","Década Negra","Década Liberal"],1],
+  ["¿Dónde comenzó la Revuelta de los Agraviados de 1827?",["Tortosa","Madrid","Cádiz"],0],
+  ["¿Qué medida derogó la Ley Sálica?",["Tratado de Valençay","Pragmática Sanción","Manifiesto de los Persas"],1],
+  ["¿Quién era el hermano de Fernando VII que reclamó el trono?",["Carlos María Isidro","Duque de Angulema","Pablo Morillo"],0],
+  ["¿En qué batalla se produjo la derrota definitiva española en el proceso de independencia americano?",["Trafalgar","Ayacucho","Bailén"],1],
+  ["¿Quiénes apoyaron a Isabel en el conflicto sucesorio?",["Los liberales","Los Cien Mil Hijos","Los realistas agraviados"],0]
+];
+let answered=0,score=0;
+const box=document.getElementById('quizBox');
+questions.forEach((q,i)=>{
+  const div=document.createElement('div');div.className='quiz-question';
+  div.innerHTML=`<h3>${i+1}. ${q[0]}</h3>`+
+    q[1].map((o,j)=>`<button class="option" data-i="${i}" data-j="${j}">${o}</button>`).join('');
+  box.appendChild(div);
+});
+box.addEventListener('click',e=>{
+  if(!e.target.classList.contains('option'))return;
+  const btn=e.target, i=+btn.dataset.i, j=+btn.dataset.j;
+  if(btn.parentElement.dataset.done)return;
+  btn.parentElement.dataset.done='1'; answered++;
+  const buttons=btn.parentElement.querySelectorAll('.option');
+  buttons.forEach(x=>{x.disabled=true;if(+x.dataset.j===questions[i][2])x.classList.add('correct')});
+  if(j===questions[i][2])score++; else btn.classList.add('wrong');
+  document.getElementById('score').textContent=`Resultado: ${score}/${answered} respondidas correctamente.`;
+  document.getElementById('bar').style.width=(answered/questions.length*100)+'%';
+  if(answered===questions.length) document.getElementById('score').textContent=`🎉 Resultado final: ${score}/${questions.length}`;
+});
+</script>
+</body>
+</html>
